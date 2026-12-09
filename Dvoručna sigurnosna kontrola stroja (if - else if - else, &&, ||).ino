@@ -33,19 +33,19 @@ void loop() {
     digitalWrite(crvenaLED, LOW);
     digitalWrite(zutaLED, LOW);
     digitalWrite(zelenaLED, HIGH);
-    Serial.println("STROJ RADI")
+    Serial.println("STROJ RADI");
   }
   else if (stanjeTipkala1 == LOW || stanjeTipkala2 == LOW)  {
     digitalWrite(crvenaLED, LOW);
     digitalWrite(zutaLED, HIGH);
     digitalWrite(zelenaLED, LOW);
-    Serial.println("UPOZORENJE")
+    Serial.println("UPOZORENJE");
   }
   else{
     digitalWrite(crvenaLED, HIGH);
     digitalWrite(zutaLED, LOW);
     digitalWrite(zelenaLED, LOW);
-    Serial.println("ALARM")
+    Serial.println("ALARM");
   }
 
   delay(100);  
